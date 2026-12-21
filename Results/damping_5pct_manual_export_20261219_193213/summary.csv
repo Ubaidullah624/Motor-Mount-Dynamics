@@ -1,0 +1,5 @@
+"damping_ratio","excitation_axis","response","peak_frequency_Hz","peak_amplitude_native_units","phase_deg","samples"
+"0.05","Z","cg_displacement_z","44.0","0.00518417134132","-87.5740716111","80"
+"0.05","Z","cg_displacement_y","44.0","2.87258822222e-07","-87.8780135439","80"
+"0.05","Z","cg_acceleration_z","44.2","397.805043647","87.2334053926","80"
+"0.05","Z","cg_acceleration_y","44.2","0.0220532970625","86.9274262896","80"

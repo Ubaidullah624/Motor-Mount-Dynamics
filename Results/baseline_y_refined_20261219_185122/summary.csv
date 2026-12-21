@@ -1,0 +1,5 @@
+"excitation_axis","response","peak_frequency_Hz","peak_amplitude_native_units","phase_deg","samples"
+"Y","cg_displacement_z","152.0","1.42869311669e-08","115.808384236","60"
+"Y","cg_displacement_y","152.75","0.00146636001992","-90.8771173822","60"
+"Y","cg_acceleration_z","152.0","0.0130312436477","-64.1917678041","60"
+"Y","cg_acceleration_y","152.75","1350.71208537","89.1230346574","60"
