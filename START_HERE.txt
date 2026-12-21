@@ -1,0 +1,11 @@
+STRUCTURAL DYNAMICS OF AN ELECTRIC MOTOR MOUNT
+
+1. Open Reports/Motor_Mount_Technical_Report.pdf.
+2. Open README.md for the project overview and main findings.
+3. Results contains accepted original ANSYS tables and mode contours.
+4. CAD contains both original STEP models; Scripts contains the sequential Mechanical stages.
+5. REPRODUCE.md describes the numerical workflow and required manual controls.
+
+This is the GitHub version. Upload the contents of the extracted Motor_Mount_Dynamics folder. Native archives and solver logs are intentionally omitted.
+
+Independent numerical engineering study; not a certified production design.
